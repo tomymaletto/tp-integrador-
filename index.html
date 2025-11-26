@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="assent/style.css">
+</head>
+<body>
+
+    <nav>
+        <button onclick="menuClientes()" class="cbd">CLIENTES</button>
+        <button onclick="menuProductos()" class="cbp">PRODUCTOS</button>
+        <button onclick="menuBuscar()" class="cbpp">BUSCAR</button>
+    </nav>
+
+    <main>
+
+        
+        <div class="contc" id="clientes" style="display: none;">
+            <h2>Gestión de Clientes</h2>
+
+            <h3>Crear Cliente</h3>
+            <label>Nombre:</label>
+            <input type="text" id="cNombre"><br>
+
+            <label>Apellido:</label>
+            <input type="text" id="cApellido"><br>
+
+            <label>DNI:</label>
+            <input type="text" id="cDni"><br>
+
+            <button onclick="crearCliente()" class="cbd">Agregar Cliente</button>
+
+            <hr>
+            <h3>Listado de Clientes</h3>
+            <button onclick="listarClientes()" class="cbd">Mostrar Clientes</button>
+            <div id="listaClientes"></div>
+        </div>
+
+   
+        <div id="productos" style="display: none;">
+            <h2>Gestión de Productos</h2>
+
+            <h3>Crear Producto</h3>
+            <label>Nombre:</label>
+            <input type="text" id="pNombre"><br>
+
+            <label>Precio:</label>
+            <input type="number" id="pPrecio"><br>
+
+            <label>Stock:</label>
+            <input type="number" id="pStock"><br>
+
+            <button onclick="crearProducto()">Agregar Producto</button>
+
+            <hr>
+            <h3>Listado de Productos</h3>
+            <button onclick="listarProductos()">Mostrar Productos</button>
+            <div id="listaProductos"></div>
+        </div>
+
+        
+    </main>
+    <div id="buscar" style="display: none;">
+        <h2>Buscar</h2>
+    
+        <div class="botones">
+            <button onclick="mostrarBuscarDni()" class="cbd">Buscar Cliente por DNI</button>
+            <button onclick="mostrarBuscarProductoNombre()" class="cbp">Buscar Producto por Nombre</button>
+            <button onclick="mostrarBuscarProductoPrecio()" class="cbpp">Buscar Producto por Precio</button>
+        </div>
+        
+    
+        <hr>
+    
+        
+        <div id="busquedaDni" style="display:none;">
+            <h3>Buscar Cliente por DNI</h3>
+            <input type="text" id="buscarDni" placeholder="Ingrese DNI">
+            <button onclick="buscarCliente()">Buscar</button>
+            <div id="clienteEncontrado"></div>
+        </div>
+    
+        
+        <div id="busquedaNombre" style="display:none;">
+            <h3>Buscar Producto por Nombre</h3>
+            <input type="text" id="buscarProductoNombre" placeholder="Ingrese nombre del producto">
+            <button onclick="buscarProducto()">Buscar</button>
+            <div id="productoEncontrado"></div>
+        </div>
+    
+        
+        <div id="busquedaPrecio" style="display:none;">
+            <h3>Buscar Productos por Precio</h3>
+            <input type="number" id="buscarProductoPrecio" placeholder="Ingrese precio">
+            <button onclick="buscarProductoPorPrecio()">Buscar</button>
+            <div id="productosPorPrecio"></div>
+        </div>
+    </div>
+    
+
+    <script src="script.js"></script>
+
+</body>
+</html>
